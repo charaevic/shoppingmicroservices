@@ -1,4 +1,4 @@
-package com.shoppingmicroservices.product_service;
+package com.shoppingmicroservices.product;
 
 import org.junit.jupiter.api.Test;
 import org.springframework.boot.test.context.SpringBootTest;

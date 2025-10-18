@@ -1,4 +1,4 @@
-package com.shoppingmicroservices.product_service;
+package com.shoppingmicroservices.product;
 
 import org.springframework.boot.SpringApplication;
 
