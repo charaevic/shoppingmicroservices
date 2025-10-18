@@ -1,0 +1,32 @@
+# IDE (IntelliJ/VS Code/Eclipse)
+**/.idea/
+**/*.iml
+**/.vscode/
+**/.project
+**/.classpath
+**/.settings/
+
+# Build outputs
+**/target/
+**/build/
+**/out/
+
+# Gradle/Maven (keep wrappers committed!)
+.mvn/
+# keep: gradlew, gradlew.bat, gradle/wrapper/**, mvnw, mvnw.cmd, .mvn/wrapper/**
+
+# Logs
+*.log
+
+# OS junk
+.DS_Store
+Thumbs.db
+
+# Env files (use .env.example instead)
+.env
+**/.env
+*.env
+*.env.*
+
+# Frontend (if any)
+**/node_modules/
