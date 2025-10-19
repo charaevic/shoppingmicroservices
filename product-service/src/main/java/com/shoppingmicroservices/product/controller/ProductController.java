@@ -1,15 +1,33 @@
 package com.shoppingmicroservices.product.controller;
 
 import com.shoppingmicroservices.product.dto.ProductRequest;
+import com.shoppingmicroservices.product.dto.ProductResponse;
+import com.shoppingmicroservices.product.model.Product;
+import com.shoppingmicroservices.product.service.ProductService;
+import lombok.RequiredArgsConstructor;
 import org.springframework.http.HttpStatus;
 import org.springframework.web.bind.annotation.*;
 
+import java.util.List;
+
 @RestController
 @RequestMapping("/api/product")
+@RequiredArgsConstructor
 public class ProductController {
+
+    private final ProductService productService;
+
     @PostMapping
     @ResponseStatus(HttpStatus.CREATED)
-    public void createProduct(@RequestBody ProductRequest productRequest){
+    public ProductResponse createProduct(@RequestBody ProductRequest productRequest){
+
+        return productService.createProduct(productRequest);
 
     }
+    @GetMapping
+    @ResponseStatus(HttpStatus.OK)
+    public List<ProductResponse> getAllProducts(){
+        return productService.getAllProducts();
+    }
+
 }
